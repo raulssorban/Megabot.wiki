@@ -6,6 +6,9 @@ Check out the other Wikis on how to set up the Bots and Mods.
 - `-name` (Required): Project name.
 - `-type` (Required): Project type (it can be "bot" or "mod").
 - `+destination` (Optional): Sets the root path of where the project is going to be created. Leaving it empty will just create it in the folder where PTGen.exe is.
+- `update`: It updates/overrides References and default bot commands.
+- `updaterefs`: It only updates/overrides References.
+- `updatedbc`: It only updates/overrides default bot commands.
 
 ## Example
 - `PTGen -name TestBot -type bot` generates a folder in which there is the Visual Studio project named _TestBot_.
