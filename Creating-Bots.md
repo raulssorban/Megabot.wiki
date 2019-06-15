@@ -64,3 +64,7 @@ Overall commands look like this:
 - `purge.few`: Removes a number of messages from this channel. (Admin-Only)
 
 Pretty friendly, [huh](https://i.imgur.com/qyxRlVU.png)?
+
+This page will eventually be updated in the future. There's just a lot of features (like discord callbacks, server, complex logging). It's all there, so when you create a mod or a bot, you'll find all usable methods. They have been carefully written, so private/internal methods don't show up, so it's not a mess to look through by yourself.
+
+I'm very Issue friendly and I am absolutely sure there are bugs/exploits, so do not input any sort of minor thing that's been bugging you out.
