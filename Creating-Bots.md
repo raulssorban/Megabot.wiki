@@ -50,3 +50,17 @@ Overall commands look like this:
 - `general.debugmode` (or `debug`): Enables/disables certain features for the Bot or Mods. (Developer-Only)
 - `general.restart` (or `restart`): Shuts the bot down then restarts it. (Developer-Only)
 - `general.quit` (or `quit`): Shuts the bot down followed with the console. (Developer-Only)
+
+### `info` Factory
+- `info.help` (or `help`): Prints GlobalBot's help information text.
+- `info.bot`: Information about the Bot's connectivity and current status. (Admin-Only)
+- `info.user`: Information about the user in general.
+- `info.server`: Information about the server.
+- `info.developer`: Information about the developer of this GlobalBot.
+- `info.contact`: Information about the contact user of this GlobalBot.
+
+### `purge` Factory
+- `purge.all`: Attempts to remove all current messages in this channel. They cannot be removed if older than a week. (Admin-Only)
+- `purge.few`: Removes a number of messages from this channel. (Admin-Only)
+
+Pretty friendly, [huh](https://i.imgur.com/D4uQB5Y.png)?
