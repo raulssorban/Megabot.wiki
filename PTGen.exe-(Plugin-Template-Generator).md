@@ -13,3 +13,4 @@ Check out the other Wikis on how to set up the Bots and Mods.
 ## Example
 - `PTGen -name TestBot -type bot` generates a folder in which there is the Visual Studio project named _TestBot_.
 - `PTGen -name TestMod -type mod` generates a folder in which there is the Visual Studio project named _TestMod_.
+- `PTGen update -name TestMod` updates a folder structure, without changing important files.
