@@ -63,4 +63,4 @@ Overall commands look like this:
 - `purge.all`: Attempts to remove all current messages in this channel. They cannot be removed if older than a week. (Admin-Only)
 - `purge.few`: Removes a number of messages from this channel. (Admin-Only)
 
-Pretty friendly, [huh](https://i.imgur.com/D4uQB5Y.png)?
+Pretty friendly, [huh](https://i.imgur.com/qyxRlVU.png)?
